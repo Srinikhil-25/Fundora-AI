@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://fundora-ai-8km2.onrender.com";
 
 export async function sendMessage(message, profile = null) {
   try {
@@ -25,8 +25,6 @@ export async function sendMessage(message, profile = null) {
   }
 }
 
-
-// Fetch funding matches using the startup profile
 export async function getFundingMatches(profile) {
   try {
     const response = await fetch(
@@ -55,6 +53,7 @@ export async function getFundingMatches(profile) {
     throw error;
   }
 }
+
 export async function getFundingExplorer() {
   try {
     const response = await fetch(
